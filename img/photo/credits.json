@@ -1,0 +1,170 @@
+{
+ "hero": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-pack-hills-c",
+  "w": 1400,
+  "h": 784
+ },
+ "hero-tall": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-pack-hills-c",
+  "w": 896,
+  "h": 933
+ },
+ "card-bangor": {
+  "credit": "Bangor waterfront from Brewer \u00b7 DrStew82, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "bangor-waterfront-1",
+  "w": 1920,
+  "h": 720
+ },
+ "card-augusta": {
+  "credit": "Augusta Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "augusta-finish-a",
+  "w": 1036,
+  "h": 914
+ },
+ "card-loon": {
+  "credit": "Loon Triathlon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "loon-kayak-dawn",
+  "w": 1400,
+  "h": 710
+ },
+ "card-lincoln": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-pack-hills-b",
+  "w": 1092,
+  "h": 746
+ },
+ "card-river": {
+  "credit": "River Driver 50 Miler 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "rd-gazebo-night",
+  "w": 1400,
+  "h": 788
+ },
+ "card-waterville": {
+  "credit": "Waterville Marathon 2026, Two Cent Bridge \u00b7 MESA race-day photos via RunSignup",
+  "source": "waterville-bridge",
+  "w": 1400,
+  "h": 788
+ },
+ "people-start": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-group-start",
+  "w": 1400,
+  "h": 788
+ },
+ "people-selfie": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-selfie",
+  "w": 1400,
+  "h": 788
+ },
+ "people-selfie-b": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-selfie-b",
+  "w": 1092,
+  "h": 788
+ },
+ "people-fire": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-firefighter",
+  "w": 980,
+  "h": 933
+ },
+ "people-flag": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-flag-finisher",
+  "w": 980,
+  "h": 788
+ },
+ "people-pink": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-runner-pink",
+  "w": 840,
+  "h": 788
+ },
+ "people-fall": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-fall-color",
+  "w": 1400,
+  "h": 788
+ },
+ "people-woods": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-woods-b",
+  "w": 1400,
+  "h": 788
+ },
+ "people-finish": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-finish-arch",
+  "w": 1400,
+  "h": 788
+ },
+ "people-podium": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-finish-podium",
+  "w": 1400,
+  "h": 788
+ },
+ "people-augusta": {
+  "credit": "Augusta Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "augusta-finish-d",
+  "w": 994,
+  "h": 933
+ },
+ "people-waterville": {
+  "credit": "Waterville Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "waterville-golden-downtown",
+  "w": 1400,
+  "h": 788
+ },
+ "people-bridge-smile": {
+  "credit": "Waterville Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "waterville-bridge-smile",
+  "w": 788,
+  "h": 839
+ },
+ "people-swim": {
+  "credit": "Loon Triathlon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "loon-swim",
+  "w": 1400,
+  "h": 747
+ },
+ "people-dawn": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-gazebo-sunrise",
+  "w": 1400,
+  "h": 788
+ },
+ "people-predawn": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-predawn-start",
+  "w": 1400,
+  "h": 788
+ },
+ "people-headlamp": {
+  "credit": "River Driver 50 Miler 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "rd-headlamp",
+  "w": 1400,
+  "h": 788
+ },
+ "people-pack": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-pack-wide",
+  "w": 1400,
+  "h": 746
+ },
+ "people-pack-b": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-pack-wide-b",
+  "w": 1400,
+  "h": 746
+ },
+ "people-golden": {
+  "credit": "Lincoln Marathon 2026 \u00b7 MESA race-day photos via RunSignup",
+  "source": "lincoln-woods-golden",
+  "w": 1400,
+  "h": 788
+ }
+}

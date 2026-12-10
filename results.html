@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Results and records · MESA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Bangor Marathon 2026 results, course records across the series, and your digital finisher medal.">
+<meta property="og:site_name" content="Maine Endurance Sports Alliance">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Results and records · MESA">
+<meta property="og:description" content="Bangor Marathon 2026 results, course records across the series, and your digital finisher medal.">
+<meta property="og:image" content="og/results.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14324F">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preload" href="fonts/BarlowCondensed-SemiBold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/Barlow-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=10302"><link rel="stylesheet" href="css/home.css?v=10302"><link rel="stylesheet" href="css/pages.css?v=10302"><link rel="stylesheet" href="css/medals.css?v=10302">
+</head>
+<body data-page="results">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a class="brand" href="index.html" aria-label="MESA home">
+      <img class="brand__mark" src="img/mesa-mark.png" width="46" height="39" alt="">
+      <span class="brand__word">MESA</span>
+      <span class="brand__full">Maine Endurance Sports Alliance</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <div class="nav__item">
+        <a href="index.html#races" aria-haspopup="true">Races</a>
+        <div class="drop" role="group" aria-label="All races">
+          <a class="drop__race" href="bangor.html"><span class="drop__date">June 6</span><span class="drop__name">Bangor Marathon</span><span class="drop__town">Bangor</span></a>
+          <a class="drop__race" href="augusta.html"><span class="drop__date">July 18</span><span class="drop__name">Augusta Marathon</span><span class="drop__town">Augusta</span></a>
+          <a class="drop__race" href="loon-triathlon.html"><span class="drop__date">Aug 8</span><span class="drop__name">Loon Triathlon</span><span class="drop__town">Lincoln</span></a>
+          <a class="drop__race" href="lincoln.html"><span class="drop__date">Sept 19</span><span class="drop__name">Lincoln Marathon</span><span class="drop__town">Lincoln</span></a>
+          <a class="drop__race" href="river-driver-50.html"><span class="drop__date">Sept 19</span><span class="drop__name">River Driver 50 Miler</span><span class="drop__town">Lincoln</span></a>
+          <a class="drop__race" href="waterville.html"><span class="drop__date">Sept 26</span><span class="drop__name">Waterville Marathon</span><span class="drop__town">Waterville</span></a>
+          <a class="drop__all" href="register.html">Register for any race</a>
+        </div>
+      </div>
+      <a href="index.html#challenges">Challenges</a>
+      <a href="results.html" aria-current="page">Results</a>
+      <a href="sponsors.html">Sponsors</a>
+      <a href="volunteer.html">Volunteer</a>
+    </nav>
+    <a class="btn btn--accent nav__cta" href="register.html">Register</a>
+    <button class="nav__burger" type="button" aria-expanded="false" aria-controls="menu" id="burger"><span></span><span></span><span class="vh">Menu</span></button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__links" aria-label="Menu">
+      <a href="index.html">Home</a>
+      <a href="index.html#races">Races</a>
+      <a href="index.html#challenges">Challenges</a>
+      <a href="results.html">Results and records</a>
+      <a href="sponsors.html">Sponsors and partners</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a class="menu__cta" href="register.html">Register for 2027</a>
+    </nav>
+    <p class="menu__foot">Bangor, Augusta, Lincoln and Waterville</p>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="rs-hero" aria-labelledby="rs-title">
+  <div class="wrap rs-hero__in">
+    <div class="rs-hero__copy">
+      <h1 class="rs-hero__title" id="rs-title">Bangor Marathon 2026 results.</h1>
+      <p class="rs-hero__lead">325 finishers across the marathon, half, 10K and 5K on June 7, 2026. Find your name and take your medal.</p>
+      <form class="finder2" role="search" autocomplete="off" onsubmit="return false">
+        <label class="vh" for="q">Search finishers by name or town</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Your name, or a town" spellcheck="false">
+        <button class="finder2__clear" type="button" id="q-clear" hidden aria-label="Clear search">×</button>
+      </form>
+      <ol class="hits" id="hits" aria-live="polite" hidden></ol>
+    </div>
+    <div class="rs-hero__medal"><div id="hero-medal" aria-hidden="true"></div><p class="mono">Every finisher gets one.</p></div>
+  </div>
+</section>
+
+<section class="rs-field" id="field" aria-labelledby="rf-title">
+  <div class="wrap">
+    <div class="rs-field__head">
+      <div>
+        <h2 class="t-h2" id="rf-title">The 2026 field, by finish time.</h2>
+      </div>
+      <div class="chips" role="tablist" aria-label="Distance">
+        <button class="chip-t" role="tab" aria-selected="true" data-set="full">Marathon <small>99</small></button>
+        <button class="chip-t" role="tab" aria-selected="false" data-set="half">Half <small>135</small></button>
+        <button class="chip-t" role="tab" aria-selected="false" data-set="10k">10K <small>36</small></button>
+        <button class="chip-t" role="tab" aria-selected="false" data-set="5k">5K <small>55</small></button>
+      </div>
+    </div>
+    <div class="histo" id="histo">
+      <svg id="histo-svg" viewBox="0 0 1200 230" role="img" aria-label="Finishers by finish time, in five-minute bins. Tap a bar to see who finished then."></svg>
+      <div class="histo__tip mono" id="histo-tip" hidden></div>
+      <p class="histo__read" id="histo-read">Each bar is five minutes of race clock.</p>
+    </div>
+    <ol class="rlist" id="rlist"></ol>
+    <div class="rlist__foot"><button class="btn btn--line" type="button" id="rlist-more" hidden>Show all</button><p class="t-small" id="rlist-note"></p></div>
+  </div>
+</section>
+
+<section class="rs-series" id="series" aria-labelledby="se-title">
+  <div class="wrap">
+    <div class="rs-series__head">
+      <h2 class="t-h2" id="se-title">Two towns or three, in one summer.</h2>
+      <p class="t-lead">They came back for a second town, and some for a third, and each earned a medal you can only get by doing it. Next summer's names go here. <a class="roll__plan" href="index.html#challenges">Plan your 2027 season</a></p>
+    </div>
+    <div class="roll3">
+      <section class="roll" aria-labelledby="roll-highlands">
+        <header class="roll__head">
+          <div class="roll__medal" data-medal="highlands" aria-hidden="true"></div>
+          <div>
+            <h3 id="roll-highlands">Run the Highlands</h3>
+            <p>20 finishers, Bangor and Lincoln</p>
+          </div>
+        </header>
+        <ol class="roll__names"><li data-n="Flori Davis">Flori Davis</li><li data-n="Gianna DeJoy">Gianna DeJoy</li><li data-n="Kim Dumala">Kim Dumala</li><li data-n="Lisa Durost">Lisa Durost</li><li data-n="Amalia Harrington">Amalia Harrington</li><li data-n="Robert Harrington">Robert Harrington</li><li data-n="Grace Hawkins">Grace Hawkins</li><li data-n="Tessa Irving">Tessa Irving</li><li data-n="Nick Lamson">Nick Lamson</li><li data-n="Tim Lamson">Tim Lamson</li><li data-n="Carrie Levesque">Carrie Levesque</li><li data-n="Serena Lufkin">Serena Lufkin</li><li data-n="Caroline O'Dwyer">Caroline O'Dwyer</li><li data-n="Karrie Ouellette">Karrie Ouellette</li><li data-n="Logan Reardon">Logan Reardon</li><li data-n="Julia Reny">Julia Reny</li><li data-n="Jessamine Robles">Jessamine Robles</li><li data-n="Michelle Roxby">Michelle Roxby</li><li data-n="Donna Ruggieri">Donna Ruggieri</li><li data-n="Daniel Weaver">Daniel Weaver</li>
+        </ol>
+      </section>
+      <section class="roll" aria-labelledby="roll-moose">
+        <header class="roll__head">
+          <div class="roll__medal" data-medal="moose" aria-hidden="true"></div>
+          <div>
+            <h3 id="roll-moose">Run the Moose</h3>
+            <p>15 finishers, Augusta and Waterville</p>
+          </div>
+        </header>
+        <ol class="roll__names"><li data-n="Tom Andrews">Tom Andrews</li><li data-n="Noah Bindar">Noah Bindar</li><li data-n="Tyler Brinkmann">Tyler Brinkmann</li><li data-n="Andy Cebula">Andy Cebula</li><li data-n="Dawn Gee">Dawn Gee</li><li data-n="Amalia Harrington">Amalia Harrington</li><li data-n="Robert Harrington">Robert Harrington</li><li data-n="Altus Kotze">Altus Kotze</li><li data-n="Jack Lapierre">Jack Lapierre</li><li data-n="Michael Martin">Michael Martin</li><li data-n="Ryan Martin">Ryan Martin</li><li data-n="Willson B. Roper III">Willson B. Roper III</li><li data-n="Patrick Stoker">Patrick Stoker</li><li data-n="Susan Stoker">Susan Stoker</li><li data-n="Tyler Welch">Tyler Welch</li>
+        </ol>
+      </section>
+      <section class="roll" aria-labelledby="roll-triplecrown">
+        <header class="roll__head">
+          <div class="roll__medal" data-medal="triplecrown" aria-hidden="true"></div>
+          <div>
+            <h3 id="roll-triplecrown">Vacationland Triple Crown</h3>
+            <p>15 finishers, any three towns</p>
+          </div>
+        </header>
+        <ol class="roll__names"><li data-n="Noah Bindar">Noah Bindar</li><li data-n="Tyler Brinkmann">Tyler Brinkmann</li><li data-n="Andy Cebula">Andy Cebula</li><li data-n="Flori Davis">Flori Davis</li><li data-n="Gianna DeJoy">Gianna DeJoy</li><li data-n="Amalia Harrington">Amalia Harrington</li><li data-n="Robert Harrington">Robert Harrington</li><li data-n="Altus Kotze">Altus Kotze</li><li data-n="Serena Lufkin">Serena Lufkin</li><li data-n="Caroline O'Dwyer">Caroline O'Dwyer</li><li data-n="Logan Reardon">Logan Reardon</li><li data-n="Julia Reny">Julia Reny</li><li data-n="Jessamine Robles">Jessamine Robles</li><li data-n="Willson B. Roper III">Willson B. Roper III</li><li data-n="Tyler Welch">Tyler Welch</li>
+        </ol>
+      </section>
+    </div>
+    <p class="roll__note"><i>Highlighted names</i> ran Bangor too: tap one to see that finish.</p>
+  </div>
+</section>
+
+<section class="rs-records" id="records" aria-labelledby="rec-title">
+  <div class="wrap">
+    <div class="rs-records__head">
+      <div><h2 class="t-h2" id="rec-title">Times to chase in 2027.</h2></div>
+      <p class="t-lead">The fastest on every MESA course so far. Chip times.</p>
+    </div>
+    <div class="rec2">
+      <section class="rec2__g" aria-label="Bangor Marathon course records">
+        <header class="rec2__head"><img src="img/medal/bangor.png" alt="" width="56" height="56" loading="lazy"><div><h3>Bangor Marathon</h3><p>Bangor, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Marathon</span>
+            <span class="rec2__cell" role="cell"><b>2:24:30</b><small>Stephen Bourguet, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>3:04:12</b><small>Dana Hatton, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Half Marathon</span>
+            <span class="rec2__cell" role="cell"><b>1:20:58</b><small>Odin Moore, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>1:28:19</b><small>Caitlyn Smith, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">10K</span>
+            <span class="rec2__cell" role="cell"><b>32:36</b><small>Kevin Richards, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>41:47</b><small>Rebecca Picard, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">5K</span>
+            <span class="rec2__cell" role="cell"><b>21:26</b><small>Ryan McLaughlin, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>20:45</b><small>Lauren Howland, 2026</small></span>
+          </div>
+        </div>
+      </section>
+      <section class="rec2__g" aria-label="Augusta Marathon course records">
+        <header class="rec2__head"><img src="img/medal/augusta.png" alt="" width="56" height="56" loading="lazy"><div><h3>Augusta Marathon</h3><p>Augusta, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Marathon</span>
+            <span class="rec2__cell" role="cell"><b>2:53:50</b><small>Iain Ridgway, 2025</small></span>
+            <span class="rec2__cell" role="cell"><b>3:24:07</b><small>Reagan Field, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Half Marathon</span>
+            <span class="rec2__cell" role="cell"><b>1:18:21</b><small>Luke Hein, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>1:32:22</b><small>Rebecca Picard, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">10K</span>
+            <span class="rec2__cell" role="cell"><b>53:06</b><small>Joe Klam, 2025</small></span>
+            <span class="rec2__cell" role="cell"><b>1:00:57</b><small>Lyndsy Gardner, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">5K</span>
+            <span class="rec2__cell" role="cell"><b>19:32</b><small>Garrett Caprood, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>23:29</b><small>Esme Field, 2026</small></span>
+          </div>
+        </div>
+      </section>
+      <section class="rec2__g" aria-label="Lincoln Marathon course records">
+        <header class="rec2__head"><img src="img/medal/lincoln.png" alt="" width="56" height="56" loading="lazy"><div><h3>Lincoln Marathon</h3><p>Lincoln, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Marathon</span>
+            <span class="rec2__cell" role="cell"><b>2:47:47</b><small>Evan Bursey, 2025</small></span>
+            <span class="rec2__cell" role="cell"><b>3:28:12</b><small>Kelly Hood, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Half Marathon</span>
+            <span class="rec2__cell" role="cell"><b>1:16:48</b><small>Jonathan McLain, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>1:24:49</b><small>Flori Davis, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">10K</span>
+            <span class="rec2__cell" role="cell"><b>48:46</b><small>William Jakola, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>49:37</b><small>Charlotte Green, 2025</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">5K</span>
+            <span class="rec2__cell" role="cell"><b>18:36</b><small>Perry Lebreton, 2025</small></span>
+            <span class="rec2__cell" role="cell"><b>23:33</b><small>Jenny Stevens, 2025</small></span>
+          </div>
+        </div>
+      </section>
+      <section class="rec2__g" aria-label="Waterville Marathon course records">
+        <header class="rec2__head"><img src="img/medal/waterville.png" alt="" width="56" height="56" loading="lazy"><div><h3>Waterville Marathon</h3><p>Waterville, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Marathon</span>
+            <span class="rec2__cell" role="cell"><b>3:45:09</b><small>Andrew McCormick, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>2:58:17</b><small>Flori Davis, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Half Marathon</span>
+            <span class="rec2__cell" role="cell"><b>1:29:52</b><small>Tyler Welch, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>1:37:41</b><small>Amalia Harrington, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">10K</span>
+            <span class="rec2__cell" role="cell"><b>46:50</b><small>Brett Oathout, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>48:01</b><small>Chloe Leishman, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">5K</span>
+            <span class="rec2__cell" role="cell"><b>24:44</b><small>Vijayan Nair, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>32:17</b><small>Danielle Fossa, 2026</small></span>
+          </div>
+        </div>
+      </section>
+      <section class="rec2__g" aria-label="Loon Triathlon course records">
+        <header class="rec2__head"><img src="img/medal/loon.png" alt="" width="56" height="56" loading="lazy"><div><h3>Loon Triathlon</h3><p>Lincoln, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Olympic Triathlon</span>
+            <span class="rec2__cell" role="cell"><b>2:38:26</b><small>Noah Bindar, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>2:46:40</b><small>Haley Plante, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Sprint Triathlon</span>
+            <span class="rec2__cell" role="cell"><b>1:17:11</b><small>Alton Robbins, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>1:15:38</b><small>Emie Lemelin, 2026</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Olympic Duathlon</span>
+            <span class="rec2__cell" role="cell"><b>3:16:25</b><small>Bryan Lackee, 2026</small></span>
+            <span class="rec2__cell" role="cell"><small>Open</small></span>
+          </div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">Sprint Duathlon</span>
+            <span class="rec2__cell" role="cell"><small>Open</small></span>
+            <span class="rec2__cell" role="cell"><b>1:52:38</b><small>Lindsey Lackee, 2026</small></span>
+          </div>
+        </div>
+      </section>
+      <section class="rec2__g" aria-label="River Driver 50 Miler course records">
+        <header class="rec2__head"><span class="rec2__nomedal" aria-hidden="true">50</span><div><h3>River Driver 50 Miler</h3><p>Lincoln, Maine</p></div></header>
+        <div class="rec2__rows" role="table">
+          <div class="rec2__row rec2__row--h" role="row"><span role="columnheader"></span><span role="columnheader">Men</span><span role="columnheader">Women</span></div>
+          <div class="rec2__row" role="row">
+            <span class="rec2__ev" role="rowheader">50 Miler</span>
+            <span class="rec2__cell" role="cell"><b>8:06:02</b><small>Jack Wilson, 2026</small></span>
+            <span class="rec2__cell" role="cell"><b>7:53:21</b><small>Katy Kelly, 2026</small></span>
+          </div>
+        </div>
+      </section>
+    </div>
+    <p class="t-small rs-records__note">Two 2026 finishes to notice: Katy Kelly was the fastest River Driver of anyone, 7:53:21; and Flori Davis won the first Waterville Marathon outright in 2:58:17, after a Bangor marathon and a Lincoln half-marathon course record in the same season.</p>
+  </div>
+</section>
+
+<section class="rs-pod" id="podiums" aria-labelledby="pod-title">
+  <div class="wrap sep">
+    <div class="rs-pod__head"><h2 class="t-h2" id="pod-title">First three home, every distance.</h2></div>
+    <div class="pods" id="podiums-grid"></div>
+    <p class="t-small">Official results from the 2026 Bangor Running Festival. Clock times shown; course records use chip times. Something not right? <a href="mailto:mesamaineinfo@gmail.com">Email MESA</a> and we'll fix it.</p>
+  </div>
+</section>
+
+<section class="rs-next" aria-labelledby="next-title">
+  <div class="wrap sep rs-next__in">
+    <h2 class="rs-next__title" id="next-title">On June 6, 2027, the clock starts again.</h2>
+    <p class="rs-next__lead">Same start on Main Street, same waterfront finish, a new medal. Bring someone who watched you cross this year.</p>
+    <div class="rs-next__cta"><a class="btn btn--accent btn--lg" href="register.html#bangor">Register for Bangor 2027</a><a class="rs-next__more" href="index.html#races">See all six start lines</a></div>
+  </div>
+</section><div class="mv fin-mv" id="medalview" hidden role="dialog" aria-modal="true" aria-labelledby="mv-name">
+  <div class="mv__bg" aria-hidden="true"></div>
+  <div class="mv__light" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="fin-fx fin-fx--back" id="mv-fx-back" aria-hidden="true"></div>
+  <button class="mv__close" type="button" id="mv-close" aria-label="Close">×</button>
+  <div class="mv__stage" id="mv-stage" data-step="finish">
+    <section class="mv__finish fin" id="mv-finish" aria-label="Your finish">
+      <div class="fin__arch" aria-hidden="true">
+        <i class="fin__leg fin__leg--l"></i><i class="fin__leg fin__leg--r"></i>
+        <div class="fin__beam"><span class="fin__word">Finish</span></div>
+      </div>
+      <div class="fin__hero">
+        <div class="fin__copy" id="fin-copy">
+          <p class="fin__kicker" id="mv-kicker">Bangor Marathon, June 7, 2026</p>
+          <h2 class="fin__name" id="mv-name">Finisher</h2>
+          <p class="fin__badge" id="mv-badge" hidden></p>
+          <div class="fin__time"><div class="fin__clock segclock" id="mv-clock" aria-hidden="true"></div><p class="vh" id="mv-time" aria-live="polite"></p></div>
+          <div class="fin__field" id="mv-field">
+            <div class="fin__bar" id="mv-fs" role="group" tabindex="0" aria-label="The field"></div>
+            <p class="fin__ends"><span id="mv-fs-gun"></span><span id="mv-fs-last"></span></p>
+            <div class="fin__tip" id="mv-fstip" hidden></div>
+          </div>
+          <dl class="fin__facts" id="mv-facts"></dl>
+          <div class="fin__acts" id="fin-acts">
+            <button class="btn btn--accent btn--lg" type="button" id="mv-share-open">Share my finish</button>
+            <button class="fin__turn" type="button" id="mv-turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.6 3.2v4h-4M5.4 20.8v-4h4"/></svg><span class="fin__turn-l">Turn the medal over</span><span class="fin__turn-s" aria-hidden="true">Turn it over</span></button>
+          </div>
+        </div>
+        <div class="fin__medal" id="fin-medal">
+          <div class="fin__glow" aria-hidden="true"></div>
+          <div class="fin__hang" id="fin-hang"><div id="mv-medal"></div></div>
+        </div>
+      </div>
+      <aside class="fin__next" id="mv-next" aria-labelledby="mv-next-title" hidden>
+        <div class="fin__nextart" aria-hidden="true"><div id="mv-next-medal"></div></div>
+        <div class="fin__nextcopy">
+          <p class="fin__nextkick">Your next medal</p>
+          <h3 class="fin__nexttitle" id="mv-next-title">Run the Highlands</h3>
+          <p class="fin__nextlead" id="mv-next-lead"></p>
+          <ol class="fin__legs" id="mv-next-legs"></ol>
+          <p class="fin__nextprice" id="mv-next-price"></p>
+          <div class="fin__nextacts"><a class="btn btn--accent btn--lg" id="mv-next-go" href="register.html#add=bangor,lincoln">Register for both</a><a class="fin__nextmore" href="index.html#challenges">How Challenge Medals work</a></div>
+        </div>
+      </aside>
+    </section>
+    <section class="mv__share" aria-label="Share your finish">
+      <div class="mv__preview">
+        <button class="mv__poster" type="button" id="mv-poster-btn" aria-label="Open the poster full size"><img id="mv-card" alt="Your finisher poster" width="1080" height="1350"></button>
+      </div>
+      <div class="mv__sharectl">
+        <button class="mv__back" type="button" id="mv-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to the medal</button>
+        <h3 class="mv__sharetitle">Your finisher poster</h3>
+        <p class="mv__sharelead">Built from your result. Add a photo from the day and it becomes yours alone; it never leaves your phone.</p>
+        <div class="seg2" role="group" aria-label="Size"><button type="button" data-fmt="story">Story</button><button type="button" data-fmt="post">Post</button></div>
+        <label class="mv__photo"><input type="file" accept="image/*" id="mv-photo"><span id="mv-photo-lbl">Add your race photo</span></label>
+        <button class="mv__photo-clear" type="button" id="mv-photo-clear" hidden>Back to the medal poster</button>
+        <div class="mv__btns">
+          <button class="btn btn--accent btn--lg" type="button" id="mv-save">Save image</button>
+          <button class="btn btn--glass btn--lg" type="button" id="mv-native" hidden>Share…</button>
+        </div>
+        <p class="mv__links">Or share a link on <a id="mv-fb" href="#" target="_blank" rel="noopener">Facebook</a> or <a id="mv-x" href="#" target="_blank" rel="noopener">X</a>, or <button type="button" id="mv-copy">copy it</button>.</p>
+        <p class="mv__next"><a href="register.html#bangor" id="mv-again">Run it again on June 6, 2027</a></p>
+      </div>
+    </section>
+  </div>
+  <div class="fin-fx fin-fx--front" id="mv-fx-front" aria-hidden="true"></div>
+  <div class="fin__flash" id="mv-flash" aria-hidden="true"></div>
+</div>
+<div class="imgmodal" id="imgmodal" hidden role="dialog" aria-modal="true" aria-label="Your poster">
+  <div class="imgmodal__in">
+    <img id="imgmodal-img" alt="Finisher poster to save and share">
+    <p class="mono" id="imgmodal-hint">Press and hold (or right-click) the image to save it, then post it to your story.</p>
+    <div class="imgmodal__btns"><button class="btn btn--accent" type="button" id="imgmodal-dl">Save</button> <button class="btn btn--glass" type="button" id="imgmodal-close">Done</button></div>
+  </div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <div class="foot__brand">
+      <span class="brand__word brand__word--lg">MESA</span>
+      <p>A Maine nonprofit bringing runners from across the country to the start lines of Central Maine.</p>
+      <p class="foot__towns">Bangor, Augusta, Lincoln and Waterville</p>
+    </div>
+    <div class="foot__col">
+      <h2>Races</h2>
+      <a href="bangor.html">Bangor Marathon</a>
+      <a href="augusta.html">Augusta Marathon</a>
+      <a href="loon-triathlon.html">Loon Triathlon</a>
+      <a href="lincoln.html">Lincoln Marathon</a>
+      <a href="river-driver-50.html">River Driver 50 Miler</a>
+      <a href="waterville.html">Waterville Marathon</a>
+    </div>
+    <div class="foot__col">
+      <h2>MESA</h2>
+      <a href="results.html">Results and records</a>
+      <a href="sponsors.html">Sponsors and partners</a>
+      <a href="register.html">Register</a>
+      <a href="https://mesa-maine.org/governance/" rel="noopener">Governance</a>
+      <a href="https://mesa-maine.org/history-continuity/" rel="noopener">History</a>
+    </div>
+    <div class="foot__col">
+      <h2>Contact</h2>
+      <p class="foot__contact"><a href="tel:+12076949184">(207) 694-9184</a></p>
+      <p class="foot__contact"><a href="mailto:mesamaineinfo@gmail.com">mesamaineinfo@gmail.com</a></p>
+      <div class="foot__social">
+        <a href="https://www.facebook.com/profile.php?id=61587280451009" rel="noopener" target="_blank" aria-label="MESA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3z"/></svg><span>Facebook</span></a>
+        <a href="https://mesa-maine.org/feed/" rel="noopener" target="_blank" aria-label="MESA news feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5a15.5 15.5 0 0 1 15.5 15.5h-3A12.5 12.5 0 0 0 4 7.5v-3zm0 6a9.5 9.5 0 0 1 9.5 9.5h-3A6.5 6.5 0 0 0 4 13.5v-3zM6 16a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span>News</span></a>
+      </div>
+      <p class="foot__news">Race-week emails, results and the newsletter go to everyone registered.</p>
+    </div>
+  </div>
+  <div class="foot__legal">
+    <span>© 2026 Maine Endurance Sports Alliance</span>
+    <a href="https://mesa-maine.org/privacy-policy/" rel="noopener">Privacy</a>
+    <a href="https://mesa-maine.org/terms-of-service/" rel="noopener">Terms</a>
+    <span class="foot__note">See you at the line.</span>
+  </div>
+</footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/data.js?v=10302"></script>
+<script src="js/site.js?v=10302"></script>
+<script src="js/prints.js?v=10302"></script>
+<script src="js/poster.js?v=10302"></script>
+<script src="js/cart.js?v=10302"></script>
+<script src="js/confetti.js?v=10302"></script>
+<script src="js/results.js?v=10302"></script>
+
+</body>
+</html>
